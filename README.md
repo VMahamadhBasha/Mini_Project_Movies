@@ -68,3 +68,13 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+## GitHub Pages Deployment
+
+This project is configured for GitHub Pages using the `gh-pages` branch.
+
+1. Commit your changes.
+2. Push to `main` (or `master`) on GitHub.
+3. On GitHub, ensure Pages is enabled and the source branch is `gh-pages`.
+
+The app will build and deploy automatically via GitHub Actions.
